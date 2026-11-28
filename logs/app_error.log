@@ -1,0 +1,84 @@
+2026-11-28 09:56:35,397 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-11-28 09:56:35,397 [INFO] werkzeug: Press CTRL+C to quit
+2026-11-28 09:56:35,425 [INFO] werkzeug:  * Restarting with stat
+2026-11-28 09:56:38,001 [WARNING] werkzeug:  * Debugger is active!
+2026-11-28 09:56:38,013 [INFO] werkzeug:  * Debugger PIN: 103-015-682
+2026-11-28 09:57:18,515 [ERROR] backend_error_logger: Unhandled Server Error pada GET /api/v1/trigger-500-demo: division by zero
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Documents\SEMESTER 3\BACKEND\UTS BACKEND\app\routes\lahan_routes.py", line 211, in trigger_server_error_demo
+    hasil = 100 / 0
+            ~~~~^~~
+ZeroDivisionError: division by zero
+2026-11-28 09:57:18,521 [INFO] werkzeug: 127.0.0.1 - - [28/Nov/2026 09:57:18] "GET /api/v1/trigger-500-demo HTTP/1.1" 500 -
+2026-11-28 10:13:07,876 [INFO] werkzeug:  * Detected change in 'c:\\Users\\ASUS\\OneDrive\\Documents\\SEMESTER 3\\BACKEND\\UTS BACKEND\\app\\schemas\\lahan_schema.py', reloading
+2026-11-28 10:13:10,017 [INFO] werkzeug:  * Restarting with stat
+2026-11-28 10:13:14,793 [WARNING] werkzeug:  * Debugger is active!
+2026-11-28 10:13:14,820 [INFO] werkzeug:  * Debugger PIN: 103-015-682
+2026-11-28 10:13:30,880 [INFO] werkzeug:  * Detected change in 'c:\\Users\\ASUS\\OneDrive\\Documents\\SEMESTER 3\\BACKEND\\UTS BACKEND\\app\\schemas\\mongo_log_schema.py', reloading
+2026-11-28 10:13:31,909 [INFO] werkzeug:  * Restarting with stat
+2026-11-28 10:13:35,013 [WARNING] werkzeug:  * Debugger is active!
+2026-11-28 10:13:35,036 [INFO] werkzeug:  * Debugger PIN: 103-015-682
+2026-11-28 10:13:49,650 [INFO] werkzeug:  * Detected change in 'c:\\Users\\ASUS\\OneDrive\\Documents\\SEMESTER 3\\BACKEND\\UTS BACKEND\\app\\routes\\lahan_routes.py', reloading
+2026-11-28 10:13:51,511 [INFO] werkzeug:  * Restarting with stat
+2026-11-28 10:13:55,162 [WARNING] werkzeug:  * Debugger is active!
+2026-11-28 10:13:55,175 [INFO] werkzeug:  * Debugger PIN: 103-015-682
+2026-11-28 10:14:07,168 [INFO] werkzeug:  * Detected change in 'c:\\Users\\ASUS\\OneDrive\\Documents\\SEMESTER 3\\BACKEND\\UTS BACKEND\\app\\routes\\mongo_log_routes.py', reloading
+2026-11-28 10:14:08,796 [INFO] werkzeug:  * Restarting with stat
+2026-11-28 10:14:11,650 [WARNING] werkzeug:  * Debugger is active!
+2026-11-28 10:14:11,663 [INFO] werkzeug:  * Debugger PIN: 103-015-682
+2026-11-28 10:14:34,459 [INFO] werkzeug:  * Detected change in 'c:\\Users\\ASUS\\OneDrive\\Documents\\SEMESTER 3\\BACKEND\\UTS BACKEND\\app\\__init__.py', reloading
+2026-11-28 10:14:35,552 [INFO] werkzeug:  * Restarting with stat
+2026-11-28 10:14:38,760 [WARNING] werkzeug:  * Debugger is active!
+2026-11-28 10:14:38,775 [INFO] werkzeug:  * Debugger PIN: 103-015-682
+2026-11-28 10:14:41,848 [INFO] werkzeug:  * Detected change in 'c:\\Users\\ASUS\\OneDrive\\Documents\\SEMESTER 3\\BACKEND\\UTS BACKEND\\app\\__init__.py', reloading
+2026-11-28 10:14:42,200 [INFO] werkzeug:  * Restarting with stat
+2026-11-28 10:14:44,798 [WARNING] werkzeug:  * Debugger is active!
+2026-11-28 10:14:44,808 [INFO] werkzeug:  * Debugger PIN: 103-015-682
+2026-11-28 10:14:47,986 [INFO] werkzeug:  * Detected change in 'c:\\Users\\ASUS\\OneDrive\\Documents\\SEMESTER 3\\BACKEND\\UTS BACKEND\\app\\__init__.py', reloading
+2026-11-28 10:14:48,831 [INFO] werkzeug:  * Restarting with stat
+2026-11-28 10:14:51,624 [WARNING] werkzeug:  * Debugger is active!
+2026-11-28 10:14:51,642 [INFO] werkzeug:  * Debugger PIN: 103-015-682
+2026-11-28 10:15:19,970 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-11-28 10:15:19,970 [INFO] werkzeug: Press CTRL+C to quit
+2026-11-28 10:15:19,980 [INFO] werkzeug:  * Restarting with stat
+2026-11-28 10:15:22,258 [WARNING] werkzeug:  * Debugger is active!
+2026-11-28 10:15:22,276 [INFO] werkzeug:  * Debugger PIN: 103-015-682
+2026-11-28 11:22:01,888 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-11-28 11:22:01,893 [INFO] werkzeug: Press CTRL+C to quit
+2026-11-28 11:22:01,911 [INFO] werkzeug:  * Restarting with stat
+2026-11-28 11:22:04,644 [WARNING] werkzeug:  * Debugger is active!
+2026-11-28 11:22:04,667 [INFO] werkzeug:  * Debugger PIN: 103-015-682
+2026-11-28 11:22:56,209 [INFO] werkzeug: 127.0.0.1 - - [28/Nov/2026 11:22:56] "POST /api/v1/tanaman HTTP/1.1" 400 -
+2026-11-28 11:23:32,213 [INFO] werkzeug: 127.0.0.1 - - [28/Nov/2026 11:23:32] "POST /api/v1/tanaman HTTP/1.1" 201 -
+2026-11-28 11:26:25,684 [INFO] werkzeug: 127.0.0.1 - - [28/Nov/2026 11:26:25] "POST /api/v1/tanaman HTTP/1.1" 422 -
+2026-11-28 11:31:57,739 [INFO] werkzeug: 127.0.0.1 - - [28/Nov/2026 11:31:57] "POST /api/v1/peta HTTP/1.1" 404 -
+2026-11-28 11:32:10,935 [INFO] werkzeug: 127.0.0.1 - - [28/Nov/2026 11:32:10] "POST /api/v1/petani HTTP/1.1" 422 -
+2026-11-28 11:33:01,363 [INFO] werkzeug: 127.0.0.1 - - [28/Nov/2026 11:33:01] "POST /api/v1/logs HTTP/1.1" 422 -
+2026-11-28 11:34:05,731 [INFO] werkzeug: 127.0.0.1 - - [28/Nov/2026 11:34:05] "POST /api/v1/lahan HTTP/1.1" 422 -
+2026-11-28 11:34:58,933 [INFO] werkzeug: 127.0.0.1 - - [28/Nov/2026 11:34:58] "POST /api/v1/ HTTP/1.1" 404 -
+2026-11-28 11:35:34,522 [INFO] werkzeug: 127.0.0.1 - - [28/Nov/2026 11:35:34] "POST /api/v1/tanaman HTTP/1.1" 400 -
+2026-11-28 11:35:51,488 [INFO] werkzeug: 127.0.0.1 - - [28/Nov/2026 11:35:51] "GET /api/v1/tanaman HTTP/1.1" 200 -
+2026-11-28 11:36:10,194 [INFO] werkzeug: 127.0.0.1 - - [28/Nov/2026 11:36:10] "GET /api/v1/ HTTP/1.1" 404 -
+2026-11-28 11:36:54,955 [INFO] werkzeug: 127.0.0.1 - - [28/Nov/2026 11:36:54] "DELETE /api/v1/tanaman HTTP/1.1" 405 -
+2026-11-28 11:37:51,951 [ERROR] backend_error_logger: Unhandled Server Error pada GET /api/v1/trigger-500-demo: division by zero
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Documents\SEMESTER 3\BACKEND\UTS BACKEND\app\routes\lahan_routes.py", line 278, in trigger_server_error_demo
+    hasil = 100 / 0
+            ~~~~^~~
+ZeroDivisionError: division by zero
+2026-11-28 11:37:52,033 [INFO] werkzeug: 127.0.0.1 - - [28/Nov/2026 11:37:52] "GET /api/v1/trigger-500-demo HTTP/1.1" 500 -
